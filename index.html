@@ -1750,10 +1750,10 @@
     // =========================================================================
     // КОНФИГУРАЦИЯ СИСТЕМЫ (РЕДАКТИРУЙТЕ ПРИ НЕОБХОДИМОСТИ)
     // =========================================================================
-    const CLOUD_DB_URL = "https://console.firebase.google.com/u/1/project/ief-key/database/ief-key-default-rtdb/data/~2F"; // Ссылка Firebase Realtime Database для онлайн-синхронизации между устройствами
+    const CLOUD_DB_URL = "https://ief-key-default-rtdb.europe-west1.firebasedatabase.app"; // Ссылка Firebase Realtime Database для онлайн-синхронизации между устройствами
     const ADMIN_PIN = "2026";
     const MAX_LOGIN_ATTEMPTS = 3;
-    const LOCKOUT_SECONDS = 60;
+    const LOCKOUT_SECONDS = 100;
 
     // Нормализация адреса Firebase
     const CLEAN_CLOUD_URL = CLOUD_DB_URL.trim().replace(/\/+$/, "");
